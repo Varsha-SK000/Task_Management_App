@@ -1,5 +1,5 @@
 import React from 'react'
-import { useForm } from '../hooks/UseForm'
+import { useForm } from '../hooks/useForm'
 
 const defaultValidate = (values) => {
   const errs = {}

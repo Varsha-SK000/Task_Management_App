@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import React, { useState } from 'react';
-import useForm from '../hooks/UseForm';
+import useForm from '../hooks/useForm';
 
 const Form = () => {
   const { formVal, setFormVal } = useForm();
